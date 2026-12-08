@@ -25,7 +25,7 @@
 | **Wi-Fi antenna** (in the little container) | Not attached yet. **Attach it if you want Wi-Fi.** See [below](#attach-the-antenna). |
 | Header pins (in the container) | Not needed today. Keep them for future projects. |
 
-![The kit: XIAO ESP32-S3 with connector, antenna, and header pins](https://gist.githubusercontent.com/USER/GIST_ID/raw/01-kit.jpg)
+![The kit: XIAO ESP32-S3 with connector, antenna, and header pins](01-kit.jpg)
 
 ---
 
@@ -265,54 +265,54 @@ Want a second sweater (or a gift)? Here's exactly how the kits were made.
 
 **1. The kit.** Board, antenna (disconnected, stored in the container), and spare header pins (not needed here).
 
-![Kit](https://gist.githubusercontent.com/USER/GIST_ID/raw/01-kit.jpg)
+![Kit](01-kit.jpg)
 
 **2. Strip the connector wires.** About 3–4 mm on the two outer wires. Strip **extra** on the middle **data** wire: that's where the resistor goes inline.
 
-![Strip](https://gist.githubusercontent.com/USER/GIST_ID/raw/02-strip.jpg)
+![Strip](02-strip.jpg)
 
 **3. Twist the resistor and the data wire together.** Wrap one resistor lead tightly around the stripped data wire. Resistors have no polarity, so either end works.
 
-![Twist](https://gist.githubusercontent.com/USER/GIST_ID/raw/03-twist.jpg)
+![Twist](03-twist.jpg)
 
 **4. Flux** the joint so solder flows instead of beading up.
 
-![Flux](https://gist.githubusercontent.com/USER/GIST_ID/raw/04-flux.jpg)
+![Flux](04-flux.jpg)
 
 **5. Solder.** Heat the joint with the iron and feed solder into the *joint*, not onto the iron tip.
 
-![Solder](https://gist.githubusercontent.com/USER/GIST_ID/raw/05-solder.jpg)
+![Solder](05-solder.jpg)
 
 **6. Trim** the excess twisted lead with flush cutters.
 
-![Trim](https://gist.githubusercontent.com/USER/GIST_ID/raw/06-trim.jpg)
+![Trim](06-trim.jpg)
 
 **7. Slide heat-shrink** over the joint *and* the resistor body, from the resistor's free end.
 
-![Heat-shrink on](https://gist.githubusercontent.com/USER/GIST_ID/raw/07-heatshrink-slide.jpg)
+![Heat-shrink on](07-heatshrink-slide.jpg)
 
 **8. Heat** it until it shrinks snug. The resistor is now an insulated, inline part of the data wire.
 
-![Heat](https://gist.githubusercontent.com/USER/GIST_ID/raw/08-heatshrink-heat.jpg)
+![Heat](08-heatshrink-heat.jpg)
 
 **9. Insert into the board.** Push the wires through the holes from the back: **+5V → `VUSB`**, **GND → `GND`**, and the
 **resistor lead → `D10`** (the closest GPIO; others work too, just change the pin in code). Bend each wire into a **U** so it clamps
 the edge of the board and holds itself in place. Then flux.
 
-![Insert](https://gist.githubusercontent.com/USER/GIST_ID/raw/09-board-insert.jpg)
+![Insert](09-board-insert.jpg)
 
 **10. Solder, then trim** the leftover wire ends.
 
-![Trim at board](https://gist.githubusercontent.com/USER/GIST_ID/raw/10-board-trim.jpg)
+![Trim at board](10-board-trim.jpg)
 
 **11. Inspect.** Solder should have flowed **into the hole** and fully wet the pad. It doesn't need to cover the whole
 hole, but it must make full contact with the pad and inside the hole. Dull, balled-up blobs mean reheat with more flux.
 
-![Final](https://gist.githubusercontent.com/USER/GIST_ID/raw/11-board-final.jpg)
+![Final](11-board-final.jpg)
 
 **12. Test.** Connect USB, flash MicroPython, reset, upload `main.py`, reset. Lights! (`python flash.py` does all of that.)
 
-![Lights](https://gist.githubusercontent.com/USER/GIST_ID/raw/12-lights.jpg)
+![Lights](12-lights.jpg)
 
 **Why the resistor?** It does nothing in normal operation (the LED's data input draws almost no current), but it limits
 current if the data line is live while the LEDs are unpowered or something shorts, protecting the first LED and the GPIO.
