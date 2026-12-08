@@ -24,9 +24,6 @@
 | **50-LED fairy light string** | WS2812B "NeoPixel"-style: every LED is individually addressable (`0`–`49`). Plugs into the connector. |
 | **Wi-Fi antenna** (in the little container) | Not attached yet. **Attach it if you want Wi-Fi.** See [below](#attach-the-antenna). |
 | Header pins (in the container) | Not needed today. Keep them for future projects. |
-
-![The kit: XIAO ESP32-S3 with connector, antenna, and header pins](01-kit.jpg)
-
 ---
 
 ## Helpful Software
