@@ -28,12 +28,9 @@
 
 ## Helpful Software
 
-**Bring:** a **laptop**, **a sweater** (or any garment you're happy to sew on), drinks and snacks to share (BYOB),
-and optionally your own **USB-C power brick** and/or a **USB-C battery pack** so you can walk around lit up.
-
 **Install on your laptop** (venue internet may be spotty, so do it at home):
 
-1. **Python 3.10+**: <https://www.python.org/downloads/> (Windows: tick *"Add python.exe to PATH"*).
+1. **Python 3.10+**: <https://www.python.org/downloads/>
 2. A few python tools:
    ```bash
    pip install mpremote esptool websockets
@@ -100,7 +97,7 @@ np[0] = (60, 0, 0)    # (red, green, blue), each 0-255
 np.write()            # nothing changes until you call write()
 ```
 
-If two boards are plugged in, pick one: `mpremote connect COM7` (Windows) or `mpremote connect /dev/cu.usbmodem101` (Mac).
+If two boards are plugged in, pick one: `mpremote connect COM<N>` (Windows) or `mpremote connect /dev/cu.usbmodem101` (Mac).
 
 ---
 
